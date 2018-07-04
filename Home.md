@@ -2,7 +2,12 @@ Welcome to the CouchHopping wiki!
 
 #CouchHopping Proposal
 
-[Component Hierarchy](https://github.com/aloonballoon/CouchHopping/wiki/Component-Hierarchy-with-Wireframes)
+-MVP List
+-Component Hierarchy [Component Hierarchy](https://github.com/aloonballoon/CouchHopping/wiki/Component-Hierarchy-with-Wireframes)
+-Database Schema
+-Routes
+-Sample State
+
 
 
 
