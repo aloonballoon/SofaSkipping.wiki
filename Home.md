@@ -4,7 +4,7 @@ Welcome to the CouchHopping wiki!
 
 * -MVP List
 * -Component Hierarchy [Component Hierarchy](https://github.com/aloonballoon/CouchHopping/wiki/Component-Hierarchy-with-Wireframes)
-* -Database Schema
+* -Database Schema [Database Schema](https://github.com/aloonballoon/CouchHopping/wiki/Database-Schema)
 * -Routes
 * -Sample State
 
