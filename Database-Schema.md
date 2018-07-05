@@ -17,6 +17,7 @@
 |occupation |string|  |
 |gender|string|not null, 4 possible choices|
 |education|string| various possible choices|
-|language_id|integer| not null|
+|language_id|integer| not null, foreign_key|
 
 home_location_id references location
+language_id references languages
