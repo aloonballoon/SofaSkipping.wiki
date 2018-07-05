@@ -3,10 +3,20 @@
 | Column Name  | Data Type | Details
 | ------------- | ------------- |----------|
 | id  | integer  | not null, primary key |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| username  | string  | not null, indexed, unique |
+|  email | string  | not null, indexed, unique |
+|  password_digest | string  | not null |
+|  session_token | string  | not null, indexed, unique |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+|  home_location_id | integer  | foreign_key, not null |
+| hosting? | string | not null, 4 possible values |
+|travelling?| string|not null, 4 possible values|
+|age|integer|not null|
+|bio|string|   |
+|occupation |string|  |
+|gender|string|not null, 4 possible choices|
+|education|string| various possible choices|
+|language_id|integer| not null|
+
+home_location_id references location
