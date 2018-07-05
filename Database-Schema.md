@@ -1,4 +1,12 @@
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+**USERS**
+
+| Column Name  | Data Type | Details
+| ------------- | ------------- |----------|
+| id  | integer  | not null, primary key |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
