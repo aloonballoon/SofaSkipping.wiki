@@ -64,5 +64,5 @@ host and traveler id reference users
 
 |Column Name| Data Type | Details |
 |---------|----------|---------|
-|id ||integer | not null, indexed, primary_key|
+|id |integer | not null, indexed, primary_key|
 |language|string | not null, unique |
