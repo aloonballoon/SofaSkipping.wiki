@@ -21,3 +21,8 @@
 
 home_location_id references location
 language_id references languages
+
+**REVIEWS**
+| Column Name  | Data Type | Details
+| ------------- | ------------- |----------|
+||||
