@@ -40,11 +40,12 @@ reviewer and reviewie_id references users
 | Column Name  | Data Type | Details
 | ------------- | ------------- |----------|
 |id|integer|not null. primary_key, indexed|
-|host_id|integer|not null, indexed|
-| traveler_id | integer | not null, indexed |
+|host_id|integer|not null, foreign_key indexed|
+| traveler_id | integer | not null, foreign_key, indexed |
 | start_date | datetime | not null |
 | end_date | datetime | not null |
+| location_id | integer | not null, foreign_key, indexed |
 
 host and traveler id reference users
 
-[:host_id, :traveler_id, :start_date, :end_date]   unique: true
+[:host_id, :traveler_id, :start_date, :end_date, :location_id]   unique: true
