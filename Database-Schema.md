@@ -22,6 +22,7 @@
 home_location_id references location
 language_id references languages
 
+
 **REVIEWS**
 
 | Column Name  | Data Type | Details
@@ -31,4 +32,18 @@ language_id references languages
 |reviewer_id|integer|not null, foreign_key, indexed|
 |reviewie_id|integer|not null, foreign_key, indexed|
 
-reviewer and reviewie_id reference users
+reviewer and reviewie_id references users
+
+
+**BOOKINGS**
+
+| Column Name  | Data Type | Details
+| ------------- | ------------- |----------|
+|id|integer|not null. primary_key, indexed|
+|host_id|integer|not null, indexed|
+| traveler_id | integer | not null, indexed |
+| start_date | datetime | not null |
+| end_date | datetime | not null |
+
+host and traveler id reference users
+[:host_id, :traveler_id, :start_date, :end_date] unique: true
