@@ -1,39 +1,37 @@
 {
   entities: {
-    : {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25
-      }
+    bookings: {
+      host_id: 52,
+      traveler_id: 25,
+      start_date: 05/19/2045,
+      end_date: 07/04/2045,
+      location_id: 87
     },
-    likes: {
+    reviews: {
       1: {
         id: 1,
-        chirp_id: 2,
-        user_id: 11
+        reviewer_id: 52,
+        reviewie_id: 11
       },
       2: {
         id: 2,
-        chirp_id: 1,
-        user_id: 11
+        reviewer_id: 52,
+        reviewie_id: 11
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "aaron_aaroness",
+        img_url: "http://maxpixel.freegreatpicture.com.jpg",
+        home_location_id: 5,
+        hosting: 'maybe',
+        traveling: 'maybe',
+        age: 25,
+        bio: "I love waterfalls!",
+        gender: "male",
+        language_id: [12, 45]
+        education: "high school"
       }
     }
   },
