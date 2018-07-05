@@ -49,3 +49,20 @@ reviewer and reviewie_id references users
 host and traveler id reference users
 
 [:host_id, :traveler_id, :start_date, :end_date, :location_id]   unique: true
+
+
+**LOCATIONS**
+
+| Column Name  | Data Type | Details
+| ------------- | ------------- |----------|
+|id| integer | not null, primary_key, indexed |
+| city | string | not null, unique |
+|country |string | not null |
+
+
+**LANGUAGES**
+
+|Column Name| Data Type | Details |
+|---------|----------|---------|
+|id ||integer | not null, indexed, primary_key|
+|language|string | not null, unique |
