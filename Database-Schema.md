@@ -23,6 +23,7 @@ home_location_id references location
 language_id references languages
 
 **REVIEWS**
+
 | Column Name  | Data Type | Details
 | ------------- | ------------- |----------|
 |id|integer|not null, primary_key, indexed|
