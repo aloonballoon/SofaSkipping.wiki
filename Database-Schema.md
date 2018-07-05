@@ -46,4 +46,5 @@ reviewer and reviewie_id references users
 | end_date | datetime | not null |
 
 host and traveler id reference users
-[:host_id, :traveler_id, :start_date, :end_date] unique: true
+
+[:host_id, :traveler_id, :start_date, :end_date]   unique: true
