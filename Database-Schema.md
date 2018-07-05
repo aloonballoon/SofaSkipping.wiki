@@ -25,4 +25,5 @@ language_id references languages
 **REVIEWS**
 | Column Name  | Data Type | Details
 | ------------- | ------------- |----------|
-||||
+|id|integer|not null, primary_key, indexed|
+|review|string|not null|
