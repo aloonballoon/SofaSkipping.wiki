@@ -2,7 +2,7 @@
 
 | Column Name  | Data Type | Details
 | ------------- | ------------- |----------|
-| id  | integer  | not null, primary key |
+| id  | integer  | not null, primary_key |
 | username  | string  | not null, indexed, unique |
 |  email | string  | not null, indexed, unique |
 |  password_digest | string  | not null |
@@ -28,3 +28,7 @@ language_id references languages
 | ------------- | ------------- |----------|
 |id|integer|not null, primary_key, indexed|
 |review|string|not null|
+|reviewer_id|integer|not null, foreign_key, indexed|
+|reviewie_id|integer|not null, foreign_key, indexed|
+
+reviewer and reviewie_id reference users
