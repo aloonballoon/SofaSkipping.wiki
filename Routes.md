@@ -29,11 +29,11 @@ BOOKINGS
 Frontend Routes
 ---------------------------------------------
 / -splash page
-/dashboard -user profile page
-/place/:place_id -location show page
-/people/:person_id -user show page (including own page, separate from dashboard)
-/people/location/:location_id - index of users at specific location
-/members -users index page based on name search result
+- /dashboard -user profile page
+- /place/:place_id -location show page
+- /people/:person_id -user show page (including own page, separate from dashboard)
+- /people/location/:location_id - index of users at specific location
+- /members -users index page based on name search result
 
 [sign in and sign up are pop up elements]
 
