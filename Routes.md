@@ -1,5 +1,5 @@
 Routes
 
 HTML
-`GET / StaticPagesController#root
+* GET / StaticPagesController#root
 
