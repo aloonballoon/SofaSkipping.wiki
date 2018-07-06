@@ -28,7 +28,7 @@ BOOKINGS
 
 Frontend Routes
 ---------------------------------------------
-/ -splash page
+- / -splash page
 - /dashboard -user profile page
 - /place/:place_id -location show page
 - /people/:person_id -user show page (including own page, separate from dashboard)
