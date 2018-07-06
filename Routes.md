@@ -23,7 +23,18 @@ BOOKINGS
 * PATCH /api/bookings/:booking_id - update booking with wildcard id
 * DELETE /api/bookings/:booking_id - delete booking with wildcard id
 
+[locations and languages do not any routes because they will have already been seeded into the database and are only referenced by other tables]
+
 
 Frontend Routes
 ---------------------------------------------
+/ -splash page
+/dashboard -user profile page
+/place/:place_id -location show page
+/people/:person_id -user show page (including own page, separate from dashboard)
+/people/location/:location_id - index of users at specific location
+/members -users index page based on name search result
+
+[sign in and sign up are pop up elements]
+
 
