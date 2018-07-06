@@ -23,6 +23,7 @@ BOOKINGS
 *PATCH /api/bookings/:booking_id - update booking with wildcard id
 *DELETE /api/bookings/:booking_id - delete booking with wildcard id
 
+
 Frontend
 ---------------------------------------------
 
