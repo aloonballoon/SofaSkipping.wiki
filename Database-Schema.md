@@ -59,3 +59,15 @@ host and traveler id reference users
 |city_latitude|integer|not null|
 |city_longitude|integer|not null|
 |image_url|string|not null|
+
+
+**LOCATION IMAGES**
+
+|-------------|---------------------|--------------------|
+|id|integer|primary_key, not null, indexed|
+|image_url|string|not null|
+|location_id|integer|foreign_key, not null, indexed|
+
+
+
+
