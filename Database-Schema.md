@@ -58,3 +58,4 @@ host and traveler id reference users
 |country |string | not null |
 |city_latitude|integer|not null|
 |city_longitude|integer|not null|
+|image_url|string|not null|
