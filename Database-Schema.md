@@ -10,17 +10,16 @@
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 |  home_location_id | integer  | foreign_key, not null |
-| hosting? | string | not null, 4 possible values |
-|travelling?| string|not null, 4 possible values|
+| hosting_status | string | not null, 4 possible values |
+|traveling_status| string|not null, 4 possible values|
 |age|integer|not null|
 |bio|string|   |
 |occupation |string|  |
 |gender|string|not null, 4 possible choices|
 |education|string| various possible choices|
-|language_id|integer| not null, foreign_key|
+|language|string| not null|
 
 home_location_id references location
-language_id references languages
 
 
 **REVIEWS**
@@ -30,9 +29,9 @@ language_id references languages
 |id|integer|not null, primary_key, indexed|
 |review|string|not null|
 |reviewer_id|integer|not null, foreign_key, indexed|
-|reviewie_id|integer|not null, foreign_key, indexed|
+|reviewee_id|integer|not null, foreign_key, indexed|
 
-reviewer and reviewie_id references users
+reviewer and reviewee_id references users
 
 
 **BOOKINGS**
@@ -44,7 +43,6 @@ reviewer and reviewie_id references users
 | traveler_id | integer | not null, foreign_key, indexed |
 | start_date | datetime | not null |
 | end_date | datetime | not null |
-| location_id | integer | not null, foreign_key, indexed |
 
 host and traveler id reference users
 
@@ -58,11 +56,3 @@ host and traveler id reference users
 |id| integer | not null, primary_key, indexed |
 | city | string | not null, unique |
 |country |string | not null |
-
-
-**LANGUAGES**
-
-|Column Name| Data Type | Details |
-|---------|----------|---------|
-|id |integer | not null, indexed, primary_key|
-|language|string | not null, unique |
