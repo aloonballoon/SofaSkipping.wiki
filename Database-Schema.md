@@ -61,12 +61,12 @@ host and traveler id reference users
 |image_url|string|not null|
 
 
-**LOCATION IMAGES**
+**STOCK_IMAGES**
 
+| Column Name  | Data Type | Details
 |-------------|---------------------|--------------------|
 |id|integer|primary_key, not null, indexed|
 |image_url|string|not null|
-|location_id|integer|foreign_key, not null, indexed|
 
 
 
