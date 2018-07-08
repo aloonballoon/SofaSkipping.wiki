@@ -57,4 +57,4 @@ host and traveler id reference users
 | city | string | not null, unique |
 |country |string | not null |
 |city_latitude|integer|not null|
-|cit_longitude|integer|not null|
+|city_longitude|integer|not null|
