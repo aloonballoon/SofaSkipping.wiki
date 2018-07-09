@@ -66,6 +66,7 @@ host and traveler id reference users
 | Column Name  | Data Type | Details
 |-------------|---------------------|--------------------|
 |id|integer|primary_key, not null, indexed|
+|image_tag|string|not null|
 |image_url|string|not null|
 
 
