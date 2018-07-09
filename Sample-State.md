@@ -1,3 +1,4 @@
+```
 {
   entities: {
     bookings: {
@@ -10,12 +11,12 @@
       1: {
         id: 1,
         reviewer_id: 52,
-        reviewie_id: 11
+        reviewee_id: 11
       },
       2: {
         id: 2,
         reviewer_id: 52,
-        reviewie_id: 11
+        reviewee_id: 11
       }
     },
     users: {
@@ -29,25 +30,35 @@
         age: 25,
         bio: "I love waterfalls!",
         gender: "male",
-        language(s): [English, Spanish, learning Swahili],
+        language(s): ["English", "Spanish", "learning Swahili"],
         education: "high school"
-      },
+      }
+     },
      locations: {
-     id: 5,
-     city: Delhi,
-     country: India,
-     latitude: 97.4325,
-     longitiude: -43.8693,
-     image_url: www.indiapictures.com
-     }
-    }
+       5: {
+        id: 5,
+        city: "Delhi",
+        country: "India",
+        latitude: 97.4325,
+        longitude: -43.8693,
+        image_url: "www.indiapictures.com"
+       },
+       6: {
+        id: 6,
+        city: "Tel Aviv",
+        country: "Israel",
+        latitude: 47.4325,
+        longitude: -43.8693,
+        image_url: "www.israelpictures.com"
+       }
+      }
   },
   stock: {
     {
      welcome: 
         {
          id: 45,
-         image_url: www.hello.com
+         image_url: "www.hello.com"
          },
      help: {
           id: 12,
@@ -63,3 +74,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
