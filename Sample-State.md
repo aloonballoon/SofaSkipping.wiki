@@ -29,7 +29,7 @@
         age: 25,
         bio: "I love waterfalls!",
         gender: "male",
-        language_id: [12, 45],
+        language(s): [English, Spanish, learning Swahili],
         education: "high school"
       },
      locations: {
