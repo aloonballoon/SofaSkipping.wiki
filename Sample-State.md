@@ -5,7 +5,6 @@
       traveler_id: 25,
       start_date: 05/19/2045,
       end_date: 07/04/2045,
-      location_id: 87
     },
     reviews: {
       1: {
@@ -30,11 +29,31 @@
         age: 25,
         bio: "I love waterfalls!",
         gender: "male",
-        language_id: [12, 45]
+        language_id: [12, 45],
         education: "high school"
-      }
+      },
+     locations: {
+     id: 5,
+     city: Delhi,
+     country: India,
+     latitude: 97.4325,
+     longitiude: -43.8693,
+     image_url: www.indiapictures.com
+     }
     }
   },
+  stock: {
+    {
+     welcome: 
+        {
+         id: 45,
+         image_url: www.hello.com
+         },
+     help: {
+          id: 12,
+          image_url: www.howcanihelpyou.com
+          }
+  }
   ui: {
     loading: true/false
   },
