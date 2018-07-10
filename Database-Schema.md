@@ -10,14 +10,9 @@
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 |  home_location_id | integer  | foreign_key, not null |
-| hosting_status | string | not null, 4 possible values |
-|traveling_status| string|not null, 4 possible values|
+| user_status | string | not null, 4 possible values |
 |age|integer|not null|
 |bio|string|   |
-|occupation |string|  |
-|gender|string|not null, 4 possible choices|
-|education|string| various possible choices|
-|language|string| not null|
 
 home_location_id references location
 
@@ -60,14 +55,6 @@ host and traveler id reference users
 |city_longitude|integer|not null|
 |image_url|string|not null|
 
-
-**STOCK_IMAGES**
-
-| Column Name  | Data Type | Details
-|-------------|---------------------|--------------------|
-|id|integer|primary_key, not null, indexed|
-|image_tag|string|not null|
-|image_url|string|not null|
 
 
 
