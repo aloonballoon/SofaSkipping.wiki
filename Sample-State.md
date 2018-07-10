@@ -31,7 +31,8 @@
         bio: "I love waterfalls!",
         gender: "male",
         language(s): ["English", "Spanish", "learning Swahili"],
-        education: "high school"
+        education: "high school",
+        review_ids: [1,5,87,456]
       }
      },
      locations: {
@@ -41,7 +42,9 @@
         country: "India",
         latitude: 97.4325,
         longitude: -43.8693,
-        image_url: "www.indiapictures.com"
+        image_url: "www.indiapictures.com",
+        host_ids: [1,2,7,45,87,456,2424],
+        traveler_ids: [54, 67, 420, 2225, 45235, 902935]
        },
        6: {
         id: 6,
@@ -49,22 +52,12 @@
         country: "Israel",
         latitude: 47.4325,
         longitude: -43.8693,
-        image_url: "www.israelpictures.com"
+        image_url: "www.israelpictures.com",
+        host_ids: [5,9,11,55,87,456,23423],
+        traveler_ids: [55, 89, 4240, 22425, 452435, 6902935]
        }
       }
   },
-  stock: {
-    {
-     welcome: 
-        {
-         id: 45,
-         image_url: "www.hello.com"
-         },
-     help: {
-          id: 12,
-          image_url: www.howcanihelpyou.com
-          }
-  }
   ui: {
     loading: true/false
   },
