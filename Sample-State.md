@@ -2,10 +2,18 @@
 {
   entities: {
     bookings: {
-      host_id: 52,
-      traveler_id: 25,
-      start_date: 05/19/2045,
-      end_date: 07/04/2045,
+      5: {
+        host_id: 52,
+        traveler_id: 25,
+        start_date: 05/19/2045,
+        end_date: 07/04/2045
+      },
+     19: {
+        host_id: 42,
+        traveler_id: 76,
+        start_date: 09/19/2045,
+        end_date: 09/20/2045
+      }
     },
     reviews: {
       1: {
@@ -32,7 +40,9 @@
         gender: "male",
         language(s): ["English", "Spanish", "learning Swahili"],
         education: "high school",
-        review_ids: [1,5,87,456]
+        review_ids: [1,5,87,456],
+        traveling_reservation_ids: [4,7,45],
+        hosting_reservation_ids: [78,435,4322]
       }
      },
      locations: {
