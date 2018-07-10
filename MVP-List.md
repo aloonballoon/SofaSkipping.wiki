@@ -27,4 +27,5 @@ List for Minimum Viable Product:
 **7. Production README (7/18/2018, .5 days)**
 
 **8. Bonus: Messaging**
+
 **9. Bonus: User/host profiles**
